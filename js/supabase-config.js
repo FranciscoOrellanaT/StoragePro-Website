@@ -12,6 +12,6 @@
    With placeholder values (any text containing "PASTE"), store.js saves the data in
    this browser's localStorage instead, the way the site worked before the database. */
 var SUPABASE_CONFIG = {
-    url: "https://xbsmopzrripjpewejrjz.supabase.co",
-    key: "sb_publishable_TltTt8C0lS4PyFUOmoBxBw_TFauuYht"
+    url: "https://supabase.com/dashboard/project/usvobtkqwrsbfkyxlzxp",
+    key: "sb_publishable_xtr-qaCc6VVfZNUcmOI4Mw_phiY-0-E"
 };
